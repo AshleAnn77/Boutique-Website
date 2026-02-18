@@ -1,0 +1,144 @@
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #E8DED2;
+    color: #1F1A17;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #F4EDE4;
+    padding: 25px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    letter-spacing: 3px;
+    color: #1F1A17;
+}
+
+.menu {
+    display: flex;
+    gap: 40px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #1F1A17;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* HERO SPLIT SECTION */
+.hero {
+    display: flex;
+    height: 90vh;
+}
+
+.hero-left {
+    width: 50%;
+    background-color: #5B0F14;
+    color: #F4EDE4;
+    padding: 100px 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-left h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 65px;
+    line-height: 1.1;
+    margin: 0 0 30px 0;
+}
+
+.hero-left p {
+    max-width: 450px;
+    font-size: 15px;
+    margin-bottom: 40px;
+}
+
+.hero-left button {
+    background: transparent;
+    border: 1px solid #F4EDE4;
+    color: #F4EDE4;
+    padding: 12px 30px;
+    cursor: pointer;
+}
+
+.hero-left button:hover {
+    background: #F4EDE4;
+    color: #5B0F14;
+}
+
+.hero-right {
+    width: 50%;
+    background-image: url('https://images.unsplash.com/photo-1520975916090-3105956dac38');
+    background-size: cover;
+    background-position: center;
+}
+
+/* SECTION HEADINGS */
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    margin-bottom: 30px;
+}
+
+/* TABLE STYLING */
+table {
+    width: 85%;
+    margin: 60px auto;
+    border-collapse: collapse;
+    background: #F4EDE4;
+}
+
+th {
+    background-color: #5B0F14;
+    color: white;
+    padding: 18px;
+    font-family: 'Playfair Display', serif;
+}
+
+td {
+    padding: 16px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+/* FORM */
+.form-container {
+    width: 60%;
+    margin: 60px auto;
+    background: #F4EDE4;
+    padding: 40px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    background: #fff;
+}
+
+button {
+    background-color: #5B0F14;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    background-color: #5B0F14;
+    color: #F4EDE4;
+    padding: 40px;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+}

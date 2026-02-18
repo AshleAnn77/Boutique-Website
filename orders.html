@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Orders</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js"></script>
+</head>
+<body onload="loadOrders()">
+
+<div class="navbar">
+    <div class="logo">VELORA ATELIER</div>
+    <div class="menu">
+        <a href="index.html">Home</a>
+        <a href="customer.html">Customers</a>
+        <a href="summary.html">Summary</a>
+    </div>
+</div>
+
+<h2 style="text-align:center; margin-top:40px;">Orders Management</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Customer</th>
+            <th>Order Date</th>
+            <th>Delivery</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody id="orderTable"></tbody>
+</table>
+
+<div class="form-container">
+    <h3>Create Order</h3>
+    <input id="customer_id" placeholder="Customer ID">
+    <input id="order_date" type="date">
+    <input id="delivery_date" type="date">
+    <select id="status">
+        <option>Pending</option>
+        <option>In Progress</option>
+        <option>Completed</option>
+    </select>
+    <button onclick="addOrder()">Create Order</button>
+</div>
+
+<div class="form-container">
+    <h3>Add Order Item</h3>
+    <input id="item_order_id" placeholder="Order ID">
+    <input id="garment_style" placeholder="Garment Style">
+    <input id="fabric_type" placeholder="Fabric Type">
+    <input id="quantity" placeholder="Quantity">
+    <input id="price" placeholder="Price">
+    <button onclick="addOrderItem()">Add Item</button>
+</div>
+
+<footer>VELORA ATELIER</footer>
+
+</body>
+</html>

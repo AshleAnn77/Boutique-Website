@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Customers</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js"></script>
+</head>
+<body onload="loadCustomers()">
+
+<div class="navbar">
+    <div class="logo">VELORA ATELIER</div>
+    <div class="menu">
+        <a href="index.html">Home</a>
+        <a href="orders.html">Orders</a>
+        <a href="summary.html">Summary</a>
+    </div>
+</div>
+
+<h2 style="text-align:center; margin-top:40px;">Customer Portfolio</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Phone</th>
+            <th>City</th>
+        </tr>
+    </thead>
+    <tbody id="customerTable"></tbody>
+</table>
+
+<div class="form-container">
+    <h3>Add Customer</h3>
+    <input id="first_name" placeholder="First Name">
+    <input id="last_name" placeholder="Last Name">
+    <input id="age" placeholder="Age">
+    <input id="phone" placeholder="Phone">
+    <input id="street" placeholder="Street">
+    <input id="city" placeholder="City">
+    <input id="pincode" placeholder="Pincode">
+    <button onclick="addCustomer()">Add Customer</button>
+</div>
+
+<footer>VELORA ATELIER</footer>
+
+</body>
+</html>
